@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tri ân Thầy Cô 20/11</title>
+
+<style>
+    body {
+        font-family: "Arial", sans-serif;
+        background-color: #fff8f0;
+        color: #333;
+        margin: 0;
+        padding: 0;
+        overflow-x: hidden;
+    }
+
+    .container {
+        max-width: 1200px;
+        margin: auto;
+        padding: 20px;
+        text-align: justify;
+        position: relative;
+    }
+
+    h1, h2 {
+        text-align: center;
+        color: #b22222;
+    }
+
+    /* Hiệu ứng tiêu đề rung */
+    @keyframes shake {
+        0%, 100% { transform: translateX(0); }
+        25% { transform: translateX(-2px); }
+        50% { transform: translateX(2px); }
+        75% { transform: translateX(-2px); }
+    }
+    h1 {
+        animation: shake 3s infinite ease-in-out;
+    }
+
+    .content-section {
+        margin: 40px 0;
+        line-height: 1.8;
+        font-size: 18px;
+    }
+
+    /* Hai cây hoa hai bên */
+    .flower-left, .flower-right {
+        position: absolute;
+        top: 50px;
+        width: 150px;
+        height: auto;
+        z-index: 1;
+    }
+    .flower-left { left: 0; }
+    .flower-right { right: 0; }
+
+    .teacher {
+        display: block;
+        margin: 0 auto 40px auto;
+        width: 200px;
+        height: auto;
+    }
+
+    /* 2A: Hiệu ứng fade-in thơ */
+    .poem {
+        text-align: center;
+        white-space: pre-line;
+        line-height: 1.8;
+        margin-top: 20px;
+        font-style: italic;
+        opacity: 0;
+        animation: fadein 3s forwards;
+    }
+    @keyframes fadein {
+        to { opacity: 1; }
+    }
+
+    /* 2D: Hiệu ứng gõ chữ */
+    .typing {
+        font-size: 20px;
+        width: 100%;
+        white-space: nowrap;
+        overflow: hidden;
+        border-right: 3px solid #b22222;
+        animation: typing 4s steps(50), blink .7s infinite step-end alternate;
+        margin-bottom: 25px;
+        text-align: center;
+        color: #b22222;
+    }
+    @keyframes typing {
+        from { width: 0; }
+        to { width: 100%; }
+    }
+    @keyframes blink {
+        50% { border-color: transparent; }
+    }
+
+    /* 2B: Hiệu ứng hoa rơi */
+    .petal {
+        position: fixed;
+        top: -10px;
+        width: 20px;
+        height: 20px;
+        background-image: url('your_flower.png');
+        background-size: cover;
+        opacity: 0.8;
+        animation: fall linear infinite;
+        z-index: 9999;
+    }
+
+    @keyframes fall {
+        0% { transform: translateY(0) rotate(0deg); }
+        100% { transform: translateY(110vh) rotate(360deg); }
+    }
+</style>
+</head>
+
+<body>
+
+<!-- Tạo hoa rơi -->
+<script>
+    for (let i = 0; i < 12; i++) {
+        let petal = document.createElement("div");
+        petal.classList.add("petal");
+        petal.style.left = Math.random() * 100 + "vw";
+        petal.style.animationDuration = (6 + Math.random() * 6) + "s";
+        petal.style.opacity = Math.random();
+        document.body.appendChild(petal);
+    }
+</script>
+
+<!-- Hai cây hoa hai bên -->
+<img src="your_flower.png" alt="Cây hoa trái tim" class="flower-left">
+<img src="your_flower.png" alt="Cây hoa trái tim" class="flower-right">
+
+<div class="container">
+
+    <!-- 2D: Gõ chữ -->
+    <div class="typing">
+        Chào mừng Ngày Nhà Giáo Việt Nam 20/11
+    </div>
+
+    <img src="your_teacher.png" alt="Giáo viên chibi áo dài" class="teacher">
+
+    <!-- I. LỜI NGỎ -->
+    <div class="content-section">
+        <h2>I. LỜI NGỎ</h2>
+        Trong cuộc đời mỗi con người, ai cũng có một bến đỗ tri thức – nơi ta học cách viết nên những dòng chữ đầu tiên, nơi ta được dạy điều hay lẽ phải, và nơi ta gặp những người lái đò tận tụy – những thầy cô giáo thầm lặng chở con thuyền tri thức cập bến tương lai. Tháng Mười Một lại về trong hương hoa sữa nồng nàn, trong cái se lạnh đầu đông và trong nỗi niềm xúc động của biết bao thế hệ học trò. Ngày 20/11 – Ngày Nhà giáo Việt Nam – là dịp để chúng ta dừng lại giữa dòng chảy vội vã của cuộc sống, để gửi đến những người thầy, người cô kính yêu lời tri ân sâu sắc nhất.
+
+        Người ta ví nghề dạy học như nghề chèo đò – lặng lẽ mà cao quý. Con đò tri thức mang theo bao thế hệ học trò, hết lớp này đến lớp khác, cập bến rồi lại khởi hành. Người lái đò vẫn âm thầm, cần mẫn giữa dòng sông mênh mông, chẳng quản nắng mưa, chẳng màng danh lợi, chỉ mong sao đưa được chuyến đò sang sông an toàn. Thầy cô chính là những người như thế – những người lặng lẽ gieo hạt giống ước mơ, tưới tắm bằng tình thương và kiên nhẫn, để một ngày nào đó, hạt mầm ấy nảy nở, kết trái trên mảnh đất đời.
+
+        Dẫu thời gian có phủ bụi lên trang vở cũ, dẫu chúng ta có trưởng thành và đi xa, hình ảnh thầy cô vẫn luôn ở lại – vẹn nguyên như thuở nào. Là giọng giảng bài trầm ấm giữa buổi sáng tinh mơ. Là ánh mắt hiền hậu dõi theo từng bước học trò. Là bàn tay kiên nhẫn sửa từng nét chữ, từng phép tính, từng câu văn. Những hy sinh ấy đôi khi giản dị đến mức người ta dễ lãng quên, nhưng chính sự thầm lặng ấy lại làm nên vẻ đẹp vĩnh cửu của nghề dạy học – nghề cao quý nhất trong những nghề cao quý.
+
+        Nhân ngày Nhà giáo Việt Nam 20/11, chúng em – những học trò nhỏ – xin được gửi đến thầy cô lời chúc chân thành nhất: chúc thầy cô luôn mạnh khỏe, hạnh phúc và tràn đầy nhiệt huyết với nghề. Cảm ơn thầy cô đã dành cả cuộc đời cho sự nghiệp trồng người, đã lặng lẽ thắp sáng bao ước mơ, chở bao thế hệ qua sông để hôm nay chúng em được vững vàng bước tiếp trên hành trình của mình.
+
+        Xin được nghiêng mình trước những “người lái đò thầm lặng” – những con người vẫn miệt mài giữa dòng sông tri thức, đem cả tấm lòng và trí tuệ để chở những ước mơ cập bến bờ tương lai. Dù năm tháng có đổi thay, dù cuộc đời có bao dâu bể, lòng biết ơn thầy cô sẽ mãi là khúc nhạc dịu dàng vang vọng trong tim mỗi chúng em.
+    </div>
+
+    <!-- II. BÀI VIẾT -->
+    <div class="content-section">
+        <h2>II. BÀI VIẾT: Tri ân người lái đò thầm lặng</h2>
+        Tháng 11 về trong làn gió se lạnh và hương hoa sữa thoang thoảng khắp nẻo đường, cũng là lúc lòng ta dâng lên bao cảm xúc thân thương, biết ơn khi nghĩ về thầy cô – những người đã lặng lẽ cống hiến cả cuộc đời cho sự nghiệp “trồng người” cao quý.
+
+        Ngày 20 tháng 11, từ lâu đã trở thành một mốc thời gian đặc biệt trong trái tim mỗi người Việt Nam. Đó là dịp để thế hệ học trò thể hiện lòng tri ân sâu sắc đến những người thầy, người cô đã truyền cho ta kiến thức, niềm tin và những bài học làm người. Dẫu thời gian có thể làm phai đi nhiều ký ức, nhưng tình thầy trò – thứ tình cảm trong sáng, thiêng liêng ấy – vẫn luôn nguyên vẹn trong tâm trí mỗi chúng ta.
+
+        Thầy cô – hai tiếng gọi thân thương, giản dị mà chất chứa biết bao tình cảm. Thầy cô không chỉ dạy ta những con chữ, con số mà còn dạy ta cách sống, cách yêu thương, cách làm người tử tế. Hình ảnh người thầy với mái tóc bạc phơ, người cô với giọng giảng dịu dàng vẫn mãi in sâu trong tâm trí, như ngọn đèn soi sáng con đường tri thức. Dù đôi khi có những lời nhắc nhở nghiêm khắc, những bài học khó hiểu, nhưng khi lớn lên, ta mới nhận ra đó chính là tình thương bao la, là sự quan tâm thầm lặng của thầy cô dành cho học trò.
+
+        Mỗi bó hoa, mỗi lời chúc, mỗi cái ôm trong ngày 20/11 không chỉ là món quà nhỏ, mà còn là sự biết ơn sâu sắc của học trò dành cho những người đã dạy dỗ mình khôn lớn. Dẫu thầy cô không mong đợi điều gì, chỉ cần thấy học trò trưởng thành, trở thành người có ích cho xã hội – ấy đã là niềm hạnh phúc lớn nhất.
+
+        Nhân ngày Nhà giáo Việt Nam, chúng ta hãy cùng nhau gửi đến thầy cô lời tri ân chân thành nhất. Cảm ơn thầy cô – những người đã dành cả thanh xuân, tâm huyết và tình yêu thương để chắp cánh cho bao ước mơ bay xa. Cầu chúc cho thầy cô luôn mạnh khỏe, hạnh phúc và tiếp tục thắp sáng những ước mơ, gieo yêu thương trên hành trình tri thức vô tận.
+    </div>
+
+    <!-- III. THƠ -->
+    <div class="content-section">
+        <h2>III. THƠ: Người Lái Đò Thầm Lặng</h2>
+        <div class="poem">
+Trên bục giảng thân quen,
+Lời thầy ngân vang mãi,
+Bảng đen và phấn trắng,
+Gieo mầm xanh tương lai.
+
+Mái tóc pha sương gió,
+Ánh mắt vẫn dịu hiền,
+Dẫu năm tháng đổi thay,
+Tình thầy còn vẹn nguyên.
+
+Cô ơi, tà áo trắng,
+Nhẹ bay giữa sân trường,
+Giọng nói như là nắng,
+Sưởi ấm hồn yêu thương.
+
+Bao trang vở ngày xưa,
+In bóng hình thầy đó,
+Từng con chữ đầu đời,
+Là yêu thương chan chứa.
+
+Ngày hai mươi tháng mười một,
+Ngàn hoa nở trong tim,
+Học trò xin cúi chào,
+Biết ơn thầy cô mãi.
+
+Dẫu mai này xa lớp,
+Trên muôn nẻo đường đời,
+Vẫn nhớ hoài năm tháng,
+Có thầy cô – người soi.
+        </div>
+    </div>
+
+    <!-- IV. TRUYỆN NGẮN -->
+    <div class="content-section">
+        <h2>IV. TRUYỆN NGẮN: Người Lái Đò Năm Ấy</h2>
+
+        Con sông quê mùa thu nào cũng trong vắt, phản chiếu bóng dáng cây cầu nhỏ nơi bao học sinh vẫn qua lại mỗi ngày. Nhưng với Minh – một cậu học trò vừa rời ghế cấp ba, dòng sông ấy còn gợi về một hình ảnh khác: người lái đò – người thầy năm xưa của em.
+
+        Ngày còn học lớp Sáu, Minh là một cậu bé nghịch ngợm, học hành chểnh mảng. Thầy giáo chủ nhiệm, thầy Khánh, thường gọi cậu lên nhắc nhở, đôi khi là quở trách, nhưng ánh mắt thầy chưa bao giờ thiếu sự dịu dàng. Minh từng giận, từng sợ, nhưng về sau mới hiểu – thầy làm vậy chỉ mong cậu tốt hơn.
+
+        Thầy Khánh thường nói: “Mỗi người học trò là một con đò nhỏ, còn thầy chỉ là người lái đò. Thầy không mong gì hơn ngoài việc các em cập bến bình an.” Câu nói ấy khi ấy Minh chẳng mấy để tâm. Cậu chỉ nhớ những lần bị thầy bắt chép phạt, những hôm ở lại lớp muộn để làm lại bài kiểm tra. Nhưng rồi, chính nhờ sự kiên nhẫn và tận tâm của thầy, Minh dần thay đổi. Cậu bắt đầu thích học, rồi đạt được những điểm tốt đầu tiên.
+
+        Năm cuối cấp, khi cả lớp chia tay, thầy Khánh đã lặng lẽ nói: “Đò nào cũng có lúc sang sông. Khi ấy, người lái đò sẽ lặng lẽ quay về bến cũ, chờ những chuyến đò khác. Các em đi xa, nhưng thầy tin các em sẽ không quên bến sông này.”
+
+        Giờ đây, Minh đã là sinh viên năm hai. Mỗi dịp 20/11, cậu lại về thăm trường cũ, mang theo bó hoa nhỏ tặng thầy Khánh. Thầy vẫn đứng đó – vẫn mái tóc điểm bạc, vẫn nụ cười hiền và giọng nói ấm áp như thuở nào.
+
+        Nhìn thầy, Minh thấy lại chính mình của những năm tháng cũ – non nớt, vụng dại, được thầy dìu dắt qua những khúc quanh của tuổi học trò. Và cậu hiểu rằng: người lái đò dù chẳng bao giờ ra khơi, nhưng nhờ họ mà bao thế hệ học trò có thể đến được bến bờ tri thức.
+
+        Ngày 20/11, bên khóm cúc vàng trước lớp, Minh khẽ nói: “Cảm ơn thầy, người lái đò năm ấy. Nhờ thầy, em đã học được cách không chỉ vượt sông, mà còn biết chèo lái cuộc đời mình.”
+    </div>
+
+</div>
+</body>
+</html>
